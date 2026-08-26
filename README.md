@@ -2,7 +2,7 @@
 
 # 안녕하세요, 이용욱입니다 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Mobile+Developer+%F0%9F%93%B1;Flutter+%7C+Android+%7C+Kotlin;Always+learning%2C+always+building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=500&lines=Full-stack+Developer+%F0%9F%92%BB;React+%7C+FastAPI+%7C+Kafka+%7C+Kubernetes;Always+learning%2C+always+building" alt="Typing SVG" />
 
 </div>
 
@@ -10,39 +10,50 @@
 
 ## 🙋‍♂️ About Me
 
-모바일 개발자를 꿈꾸는 **한국공학대학교 컴퓨터공학부** 이용욱입니다.
+풀스택 개발자를 꿈꾸는 **한국공학대학교 컴퓨터공학부** 이용욱입니다.
+프론트엔드부터 백엔드, 인프라까지 전체 파이프라인을 직접 설계하고 구현하는 걸 좋아합니다.
 
-Flutter와 Android(Kotlin)를 중심으로 사용자 경험을 고민하는 개발자로 성장하고 있습니다.
-
-- 🎯 **목표**: 모바일 개발자
-- 📱 Flutter & Kotlin 기반 앱 개발 중
-- 🌱 현재 AI 연동 앱 개발 경험 중
-- 💬 "사용자의 마음을 먼저 읽는 개발자"
+- 🎯 **목표**: 풀스택 개발자
+- 🛠 React·FastAPI 기반 서비스 개발, Kafka·Kubernetes 인프라 설계 경험
+- 🌱 로그 수집·상관분석 SIEM 파이프라인 프로젝트 진행 중
+- 💬 "문제를 끝까지 따라가서 원인을 찾는 개발자"
 
 <br/>
 
 ## 🛠 Tech Stack
 
-**Mobile**
+**Frontend**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-**Language**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Tools & DB**
+**Backend**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+**Database**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
+![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Infra & DevOps**
+
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+**Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 <br/>
 
@@ -50,9 +61,7 @@ Flutter와 Android(Kotlin)를 중심으로 사용자 경험을 고민하는 개�
 
 | 프로젝트 | 설명 | 기술 스택 |
 |---|---|---|
-| 🔔 **Alarm Study** | 알람을 끄려면 AI 퀴즈를 풀어야 하는 스마트 학습 알람 앱 | Flutter, Gemini API, SQLite |
-| 🌍 **OneClick Foreigner** | 시흥시 외국인 주민을 위한 공공서비스 앱 (시흥시 우수사례 선정 🏆) | Kotlin, Jetpack Compose, Firebase |
-| 📵 **폰쉼** | 스마트폰 과의존 해소를 위한 디지털 디톡스 앱 | Kotlin, Jetpack Compose |
+| 🛡️ **SENTINEL-OPS** | 쿠버네티스 환경의 WAF·WAS·Falco·K8s Audit 로그를 수집·상관분석해 하나의 공격 시나리오로 엮는 SIEM 대시보드 (풀스택 개발) | Kafka, Kubernetes, OpenTelemetry, OpenSearch, ClickHouse, Redis, PostgreSQL, Docker, Falco, React, FastAPI |
 
 <br/>
 
@@ -61,9 +70,7 @@ Flutter와 Android(Kotlin)를 중심으로 사용자 경험을 고민하는 개�
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yongwook0001-hub&show_icons=true&theme=tokyonight&hide_border=true)
-
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yongwook0001-hub&layout=compact&theme=tokyonight&hide_border=true)
-
 [![GitHub Streak](https://streak-stats.demolab.com?user=yongwook0001-hub&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 </div>
